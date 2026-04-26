@@ -5,9 +5,9 @@
 
 <br/>
 
-<a href="https://github.com/Vineet55423"><img src="https://komarev.com/ghpvc/?username=Riya5407&style=for-the-badge&color=185FA5&label=PROFILE+VIEWS" alt="Profile Views" /></a>
+<a href="https://github.com/Vineet55423"><img src="https://komarev.com/ghpvc/?username=Vineet55423&style=for-the-badge&color=185FA5&label=PROFILE+VIEWS" alt="Profile Views" /></a>
 &nbsp;
-<a href="https://github.com/Vineet55423?tab=followers"><img src="https://img.shields.io/github/followers/Riya5407?style=for-the-badge&color=1D9E75&label=FOLLOWERS&logo=github&logoColor=white" alt="Followers" /></a>
+<a href="https://github.com/Vineet55423?tab=followers"><img src="https://img.shields.io/github/followers/Vineet55423?style=for-the-badge&color=1D9E75&label=FOLLOWERS&logo=github&logoColor=white" alt="Followers" /></a>
 &nbsp;
 <a href="https://linkedin.com/in/vineet-yadav-377290318"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 &nbsp;
