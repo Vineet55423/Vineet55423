@@ -1,7 +1,7 @@
 ## Hi there 👋
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=185FA5&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Vineet+Yadav+%F0%9F%91%8B;CS+(AI-ML)+%F0%9F%8E%93;Building+in+AI+%E2%80%A2+Grinding+DSA+%E2%80%A2+Staying+Curious;Student+%7C+Builder+%7C+Problem+Solver+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=185FA5&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Vineet+Yadav+%F0%9F%91%8B;CS+(AI-ML)+%F0%9F%8E%93;Building+in+AI+%E2%80%A2+DSA+%E2%80%A2+Staying+Curious;Student+%7C+Builder+%7C+Problem+Solver+%F0%9F%9A%80" alt="Typing SVG" />
 
 <br/>
 
