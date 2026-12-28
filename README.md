@@ -28,16 +28,16 @@ class Vineet:
     name         = "Vineet Yadav"
     location     = "Ludhiana, India 🇮🇳"
     university   = "Panjab University"
-    degree       = "Computer Application — Sem 4"
-    languages    = ["C", "C++", "SQL", "HTML", "Python"]
+    degree       = "Computer Application - 3rd year"
+    languages    = ["Python", "SQL", "C", "C++", "HTML"]
     learning     = ["AI/ML (IIT Program)", "DBMS", "System Design", "DSA"]
     interests    = ["AI/ML", "DSA", "Web Dev", "Personal Branding"]
     dsa_grind    = "Striver A2Z + LeetCode"
     currently    = "Building real-world projects • Strengthening DSA • Exploring AI/ML deeply"
     goal_2026    = "Solve 300+ LeetCode problems • Build 3+ impactful projects • Launch my own tech startup 🚀"
     superpower   = "Turning ideas into real-world projects with consistency"
-    fun_fact     = "I still debug with print() — and yes, it works every time 😄"
-    philosophy = "Code. Learn. Build. Repeat."
+    fun_fact     = "I still debug with print() - and yes, it works every time 😄"
+    philosophy   = "Code. Learn. Build. Repeat."
 ```
 
 <br clear="right"/>
@@ -47,7 +47,7 @@ class Vineet:
 ### ⚡ What I'm Currently Doing
 
 ```
-🔨  Building  →  Scalable projects in C/C++, AI/ML & web development
+🔨  Building  →  Scalable projects in SQL, AI/ML, web development & C/C++,  
 📝  Sharing   →  Insights from DSA, AI/ML & real project builds
 📚  Learning  →  Striver A2Z + AI/ML (IIT) + problem-solving mindset
 🤝  Seeking   →  Open source, collaborations & startup opportunities 🚀
@@ -60,7 +60,7 @@ class Vineet:
 <div align="center">
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=c,cpp,html,git,github,vscode,figma,linkedin" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=python,ts,docker,anaconda,c,cpp,html,git,github,vscode,figma,linkedin" alt="Tech Stack Icons" />
 </a>
 
 </div>
@@ -70,8 +70,9 @@ class Vineet:
 <div align="center">
 
 **Currently Learning →**
+
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,js,react&theme=light&perline=3" alt="Learning" />
+  <img src="https://skillicons.dev/icons?i=pytorch,postgres,supabase,flask,&theme=light&perline=3" alt="Learning" />
 </a>
 
 </div>
@@ -113,9 +114,11 @@ class Vineet:
 
 | Project | Description | Stack | Status |
 |---|---|---|:---:|
-| 💰 [Banking System](https://github.com/Vineet55423/Banking-system) | Command-line Banking System | C | ✅ Live |
-| 🎮 [Two Games](https://github.com/Vineet55423/Projects_By_Dhanu) | Two GAMES | C | ✅ Live |
+| 💰 [Owaspzap Integrated CyberSecurity Platform](https://github.com/b91923154-ai/cyber-project) | CyberSecurity | Docker, Typescript, Owaspzap | ✅ Updation Live |
+| 🎮 [Pizza sales Project](https://github.com/Vineet55423/Pizza-sales----SQL-PROJECT) | sales analysis  | SQL | Live |
 | 🩸 [Blood Donation Platform](https://github.com/jassalgurneet3-droid/donate-blood) | Donate-Blood | Typescript,React,Supabase,Gemini API | ✅ Updation Live |
+| 🧮[ML model - Insurance amount](https://github.com/Vineet55423/Insurance-Charges-Claim-Amount-Prediction---Linear-Regression-Model) | Insurance Charges | GoogleColab, Linear Regression | ✅ Updation Live |
+| 🏦 [ML model - FD subscription](https://github.com/Vineet55423/Logistic-Regression---Banking-Dataset) | Banking | GoogleColab, Logistic Regression | ✅ Updation Live |
 
 > 🏆 **Live:** Check out my public [DSA repo](https://github.com/Vineet55423/DSA-by-Apna-College) tracking my daily Striver A2Z progress!
 
